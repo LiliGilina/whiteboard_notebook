@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #111827;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #ffffff;
+  border-right: 1px solid #d9dfeb;
+  padding: 20px;
+}
+
+.sidebar h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.hint {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #667085;
+}
+
+.primary {
+  width: 100%;
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.pages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pageCard {
+  border: 1px solid #d9dfeb;
+  border-radius: 12px;
+  padding: 10px;
+  background: #f8fafc;
+}
+
+.pageCard.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.pageName {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.pageButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.pageButtons button {
+  border: 1px solid #d9dfeb;
+  background: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.toolbar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-bottom: 1px solid #d9dfeb;
+  background: white;
+}
+
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar input[type='text'] {
+  min-width: 180px;
+  padding: 8px 10px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+}
+
+.toolbar button {
+  border: 1px solid #d9dfeb;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.notice {
+  padding: 10px 18px;
+  border-bottom: 1px solid #d9dfeb;
+  background: #f8fafc;
+  color: #475467;
+  font-size: 14px;
+}
+
+.stageWrap {
+  overflow: auto;
+  height: calc(100vh - 110px);
+  padding: 20px;
+}
+
+.stage {
+  background: white;
+  border: 1px solid #d9dfeb;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
